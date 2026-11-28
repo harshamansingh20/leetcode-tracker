@@ -1,0 +1,35 @@
+name: LeetCode tracker
+
+on:
+  schedule:
+    # UTC times. Runs at :15 and :45 IST from 10:45 AM to 12:15 AM IST,
+    # so fresh data is ready before each of Claude's :30 nags.
+    - cron: "15,45 5-18 * * *"
+  workflow_dispatch: # run by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check LeetCode progress
+        env:
+          LEETCODE_USERNAME: PCfvKlT0Rc
+        run: python3 tracker.py
+
+      - name: Save progress
+        run: |
+          git config user.name "leetcode-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "progress update"
+          git push

@@ -1,0 +1,18 @@
+# LeetCode tracker 🦉
+
+Feeds Claude's LeetCode nag notifications.
+
+A GitHub Action checks LeetCode every 30 minutes (10:45 AM to 12:15 AM IST) and writes `data/status.json`:
+
+- **2 questions of the day**, picked in a beginner-friendly order and never one you've already solved
+- Unsolved questions **carry over** to the next day instead of piling up
+- Whether each one is solved yet, plus your totals and streak
+
+Claude reads that file before each nag. It sends only those 2 links and keeps nagging until both are solved, then stops for the day.
+
+The day follows LeetCode's streak day and starts at 5:30 AM IST.
+
+The repo has to stay **public** so Claude can read the file. Your LeetCode stats are public anyway.
+
+- Change the question order or list: edit `PROBLEMS` in `tracker.py`.
+- Force a check right now: Actions tab → LeetCode tracker → Run workflow.
