@@ -1,0 +1,39 @@
+{
+  "username": "PCfvKlT0Rc",
+  "date": "2026-11-28",
+  "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
+  "checked_at": "2026-11-28T17:11:08.118588+00:00",
+  "leetcode_reachable": true,
+  "questions": [
+    {
+      "slug": "contains-duplicate",
+      "id": "217",
+      "title": "Contains Duplicate",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/contains-duplicate/",
+      "solved": false,
+      "solved_at": null
+    },
+    {
+      "slug": "best-time-to-buy-and-sell-stock",
+      "id": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "solved": false,
+      "solved_at": null
+    }
+  ],
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": true,
+  "stats": {
+    "total": 16,
+    "easy": 12,
+    "medium": 4,
+    "hard": 0,
+    "streak": 2,
+    "active_days": 12
+  }
+}

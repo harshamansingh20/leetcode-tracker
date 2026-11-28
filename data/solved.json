@@ -1,0 +1,18 @@
+{
+  "add-two-integers": 1792936935,
+  "binary-search": 1774591099,
+  "construct-uniform-parity-array-i": 1788344780,
+  "matrix-diagonal-sum": 1789109589,
+  "remove-duplicates-from-sorted-array": 1791191456,
+  "remove-element": 1791192444,
+  "richest-customer-wealth": 1789110135,
+  "rotate-array": 1770891264,
+  "rotate-image": 1774514733,
+  "search-a-2d-matrix": 1775122310,
+  "search-in-rotated-sorted-array": 1774591985,
+  "smallest-index-with-digit-sum-equal-to-index": 1790270192,
+  "two-sum": 1790356482,
+  "valid-anagram": 1795786599,
+  "valid-palindrome": 1795884066,
+  "valid-parentheses": 1795787409
+}
