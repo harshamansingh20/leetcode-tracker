@@ -17,7 +17,7 @@ import json
 import os
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 USERNAME = os.environ.get("LEETCODE_USERNAME", "PCfvKlT0Rc")
@@ -166,6 +166,21 @@ def build_status(recent, stats, solved, prev, now, fetch_q=fetch_question):
 
     all_done = all(q["solved"] for q in questions)
     prev_done_at = prev.get("all_done_at") if prev and prev.get("date") == today else None
+
+    # Tomorrow's questions, precomputed so the nags still have questions to
+    # show if GitHub skips the scheduled runs around the day change.
+    tomorrow = (now + timedelta(days=1)).strftime("%Y-%m-%d")
+    prev_next = {q["slug"]: q for q in (prev or {}).get("next_questions", [])}
+    next_slugs = pick_today({"date": today, "questions": questions}, solved, tomorrow)
+    next_questions = []
+    for slug in next_slugs:
+        m = meta.get(slug) or prev_next.get(slug) or fetch_q(slug)
+        next_questions.append({
+            "slug": slug, "id": m.get("id"), "title": m.get("title"),
+            "difficulty": m.get("difficulty"),
+            "link": f"https://leetcode.com/problems/{slug}/",
+        })
+
     return {
         "username": USERNAME,
         "date": today,
@@ -179,6 +194,8 @@ def build_status(recent, stats, solved, prev, now, fetch_q=fetch_question):
         "solved_anything_today": any(
             int(s["timestamp"]) >= day_start for s in (recent or [])),
         "stats": stats,
+        "next_date": tomorrow,
+        "next_questions": next_questions,
     }
 
 

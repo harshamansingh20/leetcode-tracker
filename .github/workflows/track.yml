@@ -2,9 +2,10 @@ name: LeetCode tracker
 
 on:
   schedule:
-    # UTC times. Runs at :15 and :45 IST from 10:45 AM to 12:15 AM IST,
-    # so fresh data is ready before each of Claude's :30 nags.
-    - cron: "15,45 5-18 * * *"
+    # Every 20 minutes, all day. GitHub often skips scheduled runs on quiet
+    # repos, so more attempts = fresher data. Claude's nags also start a run
+    # themselves before reading the status.
+    - cron: "7,27,47 * * * *"
   workflow_dispatch: # run by hand from the Actions tab
 
 permissions:

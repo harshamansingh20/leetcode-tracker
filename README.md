@@ -2,7 +2,7 @@
 
 Feeds Claude's LeetCode nag notifications.
 
-A GitHub Action checks LeetCode every 30 minutes (10:45 AM to 12:15 AM IST) and writes `data/status.json`:
+A GitHub Action checks LeetCode every 20 minutes (GitHub sometimes skips runs; the nags also start a check themselves) and writes `data/status.json`, including tomorrow's questions in advance:
 
 - **2 questions of the day**, picked in a beginner-friendly order and never one you've already solved
 - Unsolved questions **carry over** to the next day instead of piling up
