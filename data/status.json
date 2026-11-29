@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-11-29",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-11-29T11:39:41.790626+00:00",
+  "checked_at": "2026-11-29T19:34:05.139605+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Reverse Linked List",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/reverse-linked-list/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-11-29T16:33:02+00:00"
     },
     {
       "slug": "merge-two-sorted-lists",
@@ -20,37 +20,37 @@
       "title": "Merge Two Sorted Lists",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/merge-two-sorted-lists/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-11-29T16:20:52+00:00"
     }
   ],
-  "remaining": 2,
-  "all_done": false,
-  "all_done_at": null,
-  "solved_anything_today": false,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2026-11-29T19:34:05.139605+00:00",
+  "solved_anything_today": true,
   "stats": {
-    "total": 18,
-    "easy": 14,
+    "total": 20,
+    "easy": 16,
     "medium": 4,
     "hard": 0,
-    "streak": 2,
-    "active_days": 12
+    "streak": 3,
+    "active_days": 13
   },
   "next_date": "2026-11-30",
   "next_questions": [
     {
-      "slug": "reverse-linked-list",
-      "id": "206",
-      "title": "Reverse Linked List",
+      "slug": "linked-list-cycle",
+      "id": "141",
+      "title": "Linked List Cycle",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/reverse-linked-list/"
+      "link": "https://leetcode.com/problems/linked-list-cycle/"
     },
     {
-      "slug": "merge-two-sorted-lists",
-      "id": "21",
-      "title": "Merge Two Sorted Lists",
+      "slug": "maximum-depth-of-binary-tree",
+      "id": "104",
+      "title": "Maximum Depth of Binary Tree",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/merge-two-sorted-lists/"
+      "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
     }
   ]
 }
