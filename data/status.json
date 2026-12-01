@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-01",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-01T15:13:44.887132+00:00",
+  "checked_at": "2026-12-01T18:13:43.121689+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Maximum Depth of Binary Tree",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-01T17:07:01+00:00"
     },
     {
       "slug": "invert-binary-tree",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 21,
-    "easy": 17,
+    "total": 22,
+    "easy": 18,
     "medium": 4,
     "hard": 0,
-    "streak": 4,
-    "active_days": 14
+    "streak": 5,
+    "active_days": 15
   },
   "next_date": "2026-12-02",
   "next_questions": [
-    {
-      "slug": "maximum-depth-of-binary-tree",
-      "id": "104",
-      "title": "Maximum Depth of Binary Tree",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
-    },
     {
       "slug": "invert-binary-tree",
       "id": "226",
       "title": "Invert Binary Tree",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/invert-binary-tree/"
+    },
+    {
+      "slug": "same-tree",
+      "id": "100",
+      "title": "Same Tree",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/same-tree/"
     }
   ]
 }
