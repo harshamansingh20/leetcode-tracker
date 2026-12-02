@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-02",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-02T17:36:00.775667+00:00",
+  "checked_at": "2026-12-02T17:39:19.709049+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Invert Binary Tree",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/invert-binary-tree/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-02T17:38:44+00:00"
     },
     {
       "slug": "same-tree",
@@ -24,13 +24,13 @@
       "solved_at": "2026-12-02T17:30:27+00:00"
     }
   ],
-  "remaining": 1,
-  "all_done": false,
-  "all_done_at": null,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2026-12-02T17:39:19.709049+00:00",
   "solved_anything_today": true,
   "stats": {
-    "total": 23,
-    "easy": 19,
+    "total": 24,
+    "easy": 20,
     "medium": 4,
     "hard": 0,
     "streak": 6,
@@ -39,18 +39,18 @@
   "next_date": "2026-12-03",
   "next_questions": [
     {
-      "slug": "invert-binary-tree",
-      "id": "226",
-      "title": "Invert Binary Tree",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/invert-binary-tree/"
-    },
-    {
       "slug": "climbing-stairs",
       "id": "70",
       "title": "Climbing Stairs",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/climbing-stairs/"
+    },
+    {
+      "slug": "majority-element",
+      "id": "169",
+      "title": "Majority Element",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/majority-element/"
     }
   ]
 }
