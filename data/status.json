@@ -1,19 +1,10 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-04T23:59:35.876455+00:00",
+  "checked_at": "2026-12-05T06:13:12.183055+00:00",
   "leetcode_reachable": true,
   "questions": [
-    {
-      "slug": "move-zeroes",
-      "id": "283",
-      "title": "Move Zeroes",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/move-zeroes/",
-      "solved": true,
-      "solved_at": "2026-12-04T16:04:49+00:00"
-    },
     {
       "slug": "missing-number",
       "id": "268",
@@ -22,12 +13,21 @@
       "link": "https://leetcode.com/problems/missing-number/",
       "solved": false,
       "solved_at": null
+    },
+    {
+      "slug": "single-number",
+      "id": "136",
+      "title": "Single Number",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/single-number/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 1,
+  "remaining": 2,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": true,
+  "solved_anything_today": false,
   "stats": {
     "total": 27,
     "easy": 23,
@@ -36,7 +36,7 @@
     "streak": 8,
     "active_days": 18
   },
-  "next_date": "2026-12-05",
+  "next_date": "2026-12-06",
   "next_questions": [
     {
       "slug": "missing-number",
