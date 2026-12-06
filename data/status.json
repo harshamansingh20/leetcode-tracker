@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-05T22:51:19.413553+00:00",
+  "checked_at": "2026-12-06T03:52:14.465623+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "missing-number",
-      "id": "268",
-      "title": "Missing Number",
+      "slug": "merge-sorted-array",
+      "id": "88",
+      "title": "Merge Sorted Array",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/missing-number/",
-      "solved": true,
-      "solved_at": "2026-12-05T17:16:12+00:00"
+      "link": "https://leetcode.com/problems/merge-sorted-array/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "single-number",
-      "id": "136",
-      "title": "Single Number",
+      "slug": "longest-common-prefix",
+      "id": "14",
+      "title": "Longest Common Prefix",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/single-number/",
-      "solved": true,
-      "solved_at": "2026-12-05T17:12:11+00:00"
+      "link": "https://leetcode.com/problems/longest-common-prefix/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-05T18:13:19.505801+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 29,
     "easy": 25,
@@ -36,7 +36,7 @@
     "streak": 9,
     "active_days": 19
   },
-  "next_date": "2026-12-06",
+  "next_date": "2026-12-07",
   "next_questions": [
     {
       "slug": "merge-sorted-array",
