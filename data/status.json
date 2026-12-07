@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-07",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-07T15:13:20.696007+00:00",
+  "checked_at": "2026-12-07T18:13:21.096775+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Longest Common Prefix",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/longest-common-prefix/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-07T16:58:54+00:00"
     },
     {
       "slug": "plus-one",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 30,
-    "easy": 26,
+    "total": 31,
+    "easy": 27,
     "medium": 4,
     "hard": 0,
-    "streak": 10,
-    "active_days": 20
+    "streak": 11,
+    "active_days": 21
   },
   "next_date": "2026-12-08",
   "next_questions": [
-    {
-      "slug": "longest-common-prefix",
-      "id": "14",
-      "title": "Longest Common Prefix",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/longest-common-prefix/"
-    },
     {
       "slug": "plus-one",
       "id": "66",
       "title": "Plus One",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/plus-one/"
+    },
+    {
+      "slug": "is-subsequence",
+      "id": "392",
+      "title": "Is Subsequence",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/is-subsequence/"
     }
   ]
 }
