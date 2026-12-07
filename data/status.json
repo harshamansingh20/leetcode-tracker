@@ -1,19 +1,10 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-06T21:24:47.060478+00:00",
+  "checked_at": "2026-12-07T02:46:05.781138+00:00",
   "leetcode_reachable": true,
   "questions": [
-    {
-      "slug": "merge-sorted-array",
-      "id": "88",
-      "title": "Merge Sorted Array",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/merge-sorted-array/",
-      "solved": true,
-      "solved_at": "2026-12-06T17:03:09+00:00"
-    },
     {
       "slug": "longest-common-prefix",
       "id": "14",
@@ -22,12 +13,21 @@
       "link": "https://leetcode.com/problems/longest-common-prefix/",
       "solved": false,
       "solved_at": null
+    },
+    {
+      "slug": "plus-one",
+      "id": "66",
+      "title": "Plus One",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/plus-one/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 1,
+  "remaining": 2,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": true,
+  "solved_anything_today": false,
   "stats": {
     "total": 30,
     "easy": 26,
@@ -36,7 +36,7 @@
     "streak": 10,
     "active_days": 20
   },
-  "next_date": "2026-12-07",
+  "next_date": "2026-12-08",
   "next_questions": [
     {
       "slug": "longest-common-prefix",
