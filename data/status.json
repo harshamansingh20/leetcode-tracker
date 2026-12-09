@@ -1,19 +1,10 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-08T18:13:10.993643+00:00",
+  "checked_at": "2026-12-09T00:20:57.202665+00:00",
   "leetcode_reachable": true,
   "questions": [
-    {
-      "slug": "plus-one",
-      "id": "66",
-      "title": "Plus One",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/plus-one/",
-      "solved": true,
-      "solved_at": "2026-12-08T04:45:32+00:00"
-    },
     {
       "slug": "is-subsequence",
       "id": "392",
@@ -22,12 +13,21 @@
       "link": "https://leetcode.com/problems/is-subsequence/",
       "solved": false,
       "solved_at": null
+    },
+    {
+      "slug": "ransom-note",
+      "id": "383",
+      "title": "Ransom Note",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/ransom-note/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 1,
+  "remaining": 2,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": true,
+  "solved_anything_today": false,
   "stats": {
     "total": 32,
     "easy": 28,
@@ -36,7 +36,7 @@
     "streak": 12,
     "active_days": 22
   },
-  "next_date": "2026-12-09",
+  "next_date": "2026-12-10",
   "next_questions": [
     {
       "slug": "is-subsequence",
