@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-10",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-10T06:45:51.977851+00:00",
+  "checked_at": "2026-12-10T09:13:27.867059+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Middle of the Linked List",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/middle-of-the-linked-list/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-10T06:52:23+00:00"
     },
     {
       "slug": "fibonacci-number",
@@ -20,17 +20,17 @@
       "title": "Fibonacci Number",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/fibonacci-number/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-10T06:54:07+00:00"
     }
   ],
-  "remaining": 2,
-  "all_done": false,
-  "all_done_at": null,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2026-12-10T09:13:27.867059+00:00",
   "solved_anything_today": true,
   "stats": {
-    "total": 35,
-    "easy": 31,
+    "total": 37,
+    "easy": 33,
     "medium": 4,
     "hard": 0,
     "streak": 14,
@@ -39,18 +39,18 @@
   "next_date": "2026-12-11",
   "next_questions": [
     {
-      "slug": "middle-of-the-linked-list",
-      "id": "876",
-      "title": "Middle of the Linked List",
+      "slug": "remove-linked-list-elements",
+      "id": "203",
+      "title": "Remove Linked List Elements",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/middle-of-the-linked-list/"
+      "link": "https://leetcode.com/problems/remove-linked-list-elements/"
     },
     {
-      "slug": "fibonacci-number",
-      "id": "509",
-      "title": "Fibonacci Number",
+      "slug": "binary-tree-inorder-traversal",
+      "id": "94",
+      "title": "Binary Tree Inorder Traversal",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/fibonacci-number/"
+      "link": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
     }
   ]
 }
