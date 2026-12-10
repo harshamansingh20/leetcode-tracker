@@ -14,5 +14,6 @@ The day follows LeetCode's streak day and starts at 5:30 AM IST.
 
 The repo has to stay **public** so Claude can read the file. Your LeetCode stats are public anyway.
 
+- **DSA exam mode (until 2027-01-09):** questions come from `SYLLABUS_PROBLEMS` in `tracker.py`, one per day from each track: linked lists → stacks/queues → heaps/hashing, and recursion/trees → merge sort → graphs (BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall). After that date the normal list returns automatically; change `SYLLABUS_UNTIL` to extend it.
 - Change the question order or list: edit `PROBLEMS` in `tracker.py`.
 - Force a check right now: Actions tab → LeetCode tracker → Run workflow.

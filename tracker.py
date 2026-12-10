@@ -64,6 +64,70 @@ PROBLEMS = [
     "unique-paths", "jump-game",
 ]
 
+# DSA exam prep: until SYLLABUS_UNTIL (inclusive), questions come only from
+# this list, which follows the exam syllabus. After that, PROBLEMS takes over
+# again. Two tracks are interleaved so each day gets one question from each:
+#   Track A: linked lists (Unit II) -> stacks & queues (Unit III)
+#            -> heaps & hashing (Unit V)
+#   Track B: recursion & trees (Unit IV) -> merge sort -> graphs (Unit VI)
+# Light on arrays on purpose. Extras at the end are used once both tracks run out.
+SYLLABUS_UNTIL = "2027-01-09"
+_TRACK_A = [
+    # Unit II: linked lists (singly, circular, two-way)
+    "middle-of-the-linked-list", "remove-linked-list-elements",
+    "remove-duplicates-from-sorted-list", "palindrome-linked-list",
+    "intersection-of-two-linked-lists", "design-linked-list",
+    "remove-nth-node-from-end-of-list", "linked-list-cycle-ii", "rotate-list",
+    "odd-even-linked-list", "design-browser-history", "insertion-sort-list",
+    # Unit III: stacks, polish notation, queues, deques
+    "implement-queue-using-stacks", "implement-stack-using-queues",
+    "baseball-game", "min-stack", "evaluate-reverse-polish-notation",
+    "number-of-recent-calls", "next-greater-element-i", "design-circular-queue",
+    "daily-temperatures", "basic-calculator-ii", "design-circular-deque",
+    # Unit V: hashing, heaps / priority queues
+    "design-hashmap", "last-stone-weight", "kth-largest-element-in-a-stream",
+    "kth-largest-element-in-an-array", "top-k-frequent-elements",
+    "group-anagrams",
+]
+_TRACK_B = [
+    # Unit IV: recursion, traversals, complete trees, BST ops, merge sort
+    "fibonacci-number", "binary-tree-inorder-traversal",
+    "binary-tree-preorder-traversal", "binary-tree-postorder-traversal",
+    "symmetric-tree", "balanced-binary-tree", "diameter-of-binary-tree",
+    "binary-tree-level-order-traversal", "check-completeness-of-a-binary-tree",
+    "search-in-a-binary-search-tree", "insert-into-a-binary-search-tree",
+    "validate-binary-search-tree",
+    "lowest-common-ancestor-of-a-binary-search-tree", "delete-node-in-a-bst",
+    "kth-smallest-element-in-a-bst", "sort-list",
+    # Unit VI: BFS, DFS, Dijkstra, Bellman-Ford, Floyd-Warshall
+    "find-if-path-exists-in-graph", "flood-fill", "number-of-islands",
+    "keys-and-rooms", "rotting-oranges", "max-area-of-island", "clone-graph",
+    "course-schedule", "shortest-path-in-binary-matrix", "network-delay-time",
+    "path-with-maximum-probability", "cheapest-flights-within-k-stops",
+    "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+]
+_EXTRAS = [
+    "sort-an-array", "path-sum", "subtree-of-another-tree",
+    "construct-binary-tree-from-preorder-and-inorder-traversal",
+    "binary-tree-right-side-view", "design-hashset",
+    "sort-characters-by-frequency", "search-insert-position",
+]
+SYLLABUS_PROBLEMS = [s for pair in zip(_TRACK_A, _TRACK_B) for s in pair]
+SYLLABUS_PROBLEMS += _TRACK_A[len(_TRACK_B):] + _TRACK_B[len(_TRACK_A):] + _EXTRAS
+
+
+def syllabus_mode(day):
+    return day <= SYLLABUS_UNTIL
+
+
+def pool_for(day):
+    return SYLLABUS_PROBLEMS if syllabus_mode(day) else PROBLEMS
+
+
+def allowed(slug, day):
+    """In syllabus mode, only syllabus questions may be (or stay) picked."""
+    return not syllabus_mode(day) or slug in SYLLABUS_PROBLEMS
+
 
 def gql(query, variables):
     req = urllib.request.Request(
@@ -124,18 +188,23 @@ def load(path, default):
         return default
 
 
-def pick_today(prev, solved, today):
-    """Carry over yesterday's unsolved questions, then fill with new ones."""
-    chosen = []
-    if prev and prev.get("date") != today:
-        chosen = [q["slug"] for q in prev.get("questions", [])
-                  if q["slug"] not in solved][:PER_DAY]
-    for slug in PROBLEMS:
+def fill(chosen, solved, day):
+    chosen = list(chosen)
+    for slug in pool_for(day):
         if len(chosen) >= PER_DAY:
             break
         if slug not in solved and slug not in chosen:
             chosen.append(slug)
     return chosen
+
+
+def pick_today(prev, solved, today):
+    """Carry over yesterday's unsolved questions, then fill with new ones."""
+    chosen = []
+    if prev and prev.get("date") != today:
+        chosen = [q["slug"] for q in prev.get("questions", [])
+                  if q["slug"] not in solved and allowed(q["slug"], today)][:PER_DAY]
+    return fill(chosen, solved, today)
 
 
 def build_status(recent, stats, solved, prev, now, fetch_q=fetch_question):
@@ -145,6 +214,10 @@ def build_status(recent, stats, solved, prev, now, fetch_q=fetch_question):
     if prev and prev.get("date") == today:
         slugs = [q["slug"] for q in prev["questions"]]
         meta = {q["slug"]: q for q in prev["questions"]}
+        # Pool changed mid-day: swap out unsolved questions that no longer fit.
+        keep = [s for s in slugs if s in solved or allowed(s, today)]
+        if len(keep) != len(slugs):
+            slugs = fill(keep, solved, today)
     else:
         slugs = pick_today(prev, solved, today)
         meta = {}
