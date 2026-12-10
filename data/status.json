@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-10",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-10T06:13:19.262594+00:00",
+  "checked_at": "2026-12-10T06:40:10.443338+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Is Subsequence",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/is-subsequence/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-10T06:24:47+00:00"
     },
     {
       "slug": "ransom-note",
@@ -20,37 +20,37 @@
       "title": "Ransom Note",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/ransom-note/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-10T06:31:45+00:00"
     }
   ],
-  "remaining": 2,
-  "all_done": false,
-  "all_done_at": null,
-  "solved_anything_today": false,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2026-12-10T06:40:10.443338+00:00",
+  "solved_anything_today": true,
   "stats": {
-    "total": 33,
-    "easy": 29,
+    "total": 35,
+    "easy": 31,
     "medium": 4,
     "hard": 0,
-    "streak": 13,
-    "active_days": 23
+    "streak": 14,
+    "active_days": 24
   },
   "next_date": "2026-12-11",
   "next_questions": [
     {
-      "slug": "is-subsequence",
-      "id": "392",
-      "title": "Is Subsequence",
+      "slug": "middle-of-the-linked-list",
+      "id": "876",
+      "title": "Middle of the Linked List",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/is-subsequence/"
+      "link": "https://leetcode.com/problems/middle-of-the-linked-list/"
     },
     {
-      "slug": "ransom-note",
-      "id": "383",
-      "title": "Ransom Note",
+      "slug": "fibonacci-number",
+      "id": "509",
+      "title": "Fibonacci Number",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/ransom-note/"
+      "link": "https://leetcode.com/problems/fibonacci-number/"
     }
   ]
 }
