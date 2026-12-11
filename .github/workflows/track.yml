@@ -2,23 +2,24 @@ name: LeetCode tracker
 
 on:
   schedule:
-    # Every 20 minutes, all day. GitHub often skips scheduled runs on quiet
-    # repos, so more attempts = fresher data. Claude's nags also start a run
-    # themselves before reading the status.
+    # GitHub skips most scheduled runs on quiet repos (about 2 a day get
+    # through), so this cron is only a restarter. The "next" job below keeps
+    # the tracker running every ~20 minutes by starting its own next run.
     - cron: "7,27,47 * * * *"
   workflow_dispatch: # run by hand from the Actions tab
 
 permissions:
   contents: write
-
-concurrency:
-  group: tracker
-  cancel-in-progress: false
+  actions: write # lets the "next" job start the next run
 
 jobs:
   track:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
+    # One check at a time, so pushes never race.
+    concurrency:
+      group: tracker
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
 
@@ -33,4 +34,28 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "progress update"
+          git pull --rebase --quiet origin main
           git push
+
+  next:
+    # Wait, then start the next run of this workflow. Only one waiting "next"
+    # job exists at a time: a newer one (from a manual, scheduled or chained
+    # run) cancels the older one, so the chain never doubles up or dies while
+    # any run is still going.
+    needs: track
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency:
+      group: tracker-next
+      cancel-in-progress: true
+    steps:
+      - name: Wait before the next check
+        run: sleep 1080 # 18 minutes
+
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/track.yml/dispatches" \
+            -f ref="${{ github.event.repository.default_branch }}"
