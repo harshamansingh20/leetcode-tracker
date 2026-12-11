@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-10T18:13:13.272892+00:00",
+  "checked_at": "2026-12-11T06:13:18.674637+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "middle-of-the-linked-list",
-      "id": "876",
-      "title": "Middle of the Linked List",
+      "slug": "remove-linked-list-elements",
+      "id": "203",
+      "title": "Remove Linked List Elements",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/middle-of-the-linked-list/",
-      "solved": true,
-      "solved_at": "2026-12-10T06:52:23+00:00"
+      "link": "https://leetcode.com/problems/remove-linked-list-elements/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "fibonacci-number",
-      "id": "509",
-      "title": "Fibonacci Number",
+      "slug": "binary-tree-inorder-traversal",
+      "id": "94",
+      "title": "Binary Tree Inorder Traversal",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/fibonacci-number/",
-      "solved": true,
-      "solved_at": "2026-12-10T06:54:07+00:00"
+      "link": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-10T09:13:27.867059+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 37,
     "easy": 33,
@@ -36,7 +36,7 @@
     "streak": 14,
     "active_days": 24
   },
-  "next_date": "2026-12-11",
+  "next_date": "2026-12-12",
   "next_questions": [
     {
       "slug": "remove-linked-list-elements",
