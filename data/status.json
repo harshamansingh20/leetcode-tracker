@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-11T23:54:29.208224+00:00",
+  "checked_at": "2026-12-12T00:12:43.297071+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "remove-linked-list-elements",
-      "id": "203",
-      "title": "Remove Linked List Elements",
+      "slug": "remove-duplicates-from-sorted-list",
+      "id": "83",
+      "title": "Remove Duplicates from Sorted List",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/remove-linked-list-elements/",
-      "solved": true,
-      "solved_at": "2026-12-11T13:10:52+00:00"
+      "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "binary-tree-inorder-traversal",
-      "id": "94",
-      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-preorder-traversal",
+      "id": "144",
+      "title": "Binary Tree Preorder Traversal",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
-      "solved": true,
-      "solved_at": "2026-12-11T13:44:40+00:00"
+      "link": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-11T14:41:55.359721+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 39,
     "easy": 35,
@@ -36,7 +36,7 @@
     "streak": 15,
     "active_days": 25
   },
-  "next_date": "2026-12-12",
+  "next_date": "2026-12-13",
   "next_questions": [
     {
       "slug": "remove-duplicates-from-sorted-list",
