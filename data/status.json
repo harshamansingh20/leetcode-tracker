@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-12",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-12T13:38:19.346148+00:00",
+  "checked_at": "2026-12-12T13:56:33.360966+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Remove Duplicates from Sorted List",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-12T13:50:02+00:00"
     },
     {
       "slug": "binary-tree-preorder-traversal",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 39,
-    "easy": 35,
+    "total": 40,
+    "easy": 36,
     "medium": 4,
     "hard": 0,
-    "streak": 15,
-    "active_days": 25
+    "streak": 16,
+    "active_days": 26
   },
   "next_date": "2026-12-13",
   "next_questions": [
-    {
-      "slug": "remove-duplicates-from-sorted-list",
-      "id": "83",
-      "title": "Remove Duplicates from Sorted List",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/"
-    },
     {
       "slug": "binary-tree-preorder-traversal",
       "id": "144",
       "title": "Binary Tree Preorder Traversal",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/binary-tree-preorder-traversal/"
+    },
+    {
+      "slug": "palindrome-linked-list",
+      "id": "234",
+      "title": "Palindrome Linked List",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/palindrome-linked-list/"
     }
   ]
 }
