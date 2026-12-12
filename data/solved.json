@@ -3,6 +3,8 @@
   "best-time-to-buy-and-sell-stock": 1795889429,
   "binary-search": 1774591099,
   "binary-tree-inorder-traversal": 1796996680,
+  "binary-tree-postorder-traversal": 1797085652,
+  "binary-tree-preorder-traversal": 1797085331,
   "climbing-stairs": 1796292206,
   "construct-uniform-parity-array-i": 1788344780,
   "contains-duplicate": 1795890190,
