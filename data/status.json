@@ -1,19 +1,10 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-13T23:59:31.035131+00:00",
+  "checked_at": "2026-12-14T00:17:45.586380+00:00",
   "leetcode_reachable": true,
   "questions": [
-    {
-      "slug": "palindrome-linked-list",
-      "id": "234",
-      "title": "Palindrome Linked List",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/palindrome-linked-list/",
-      "solved": true,
-      "solved_at": "2026-12-13T14:17:14+00:00"
-    },
     {
       "slug": "intersection-of-two-linked-lists",
       "id": "160",
@@ -22,12 +13,21 @@
       "link": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
       "solved": false,
       "solved_at": null
+    },
+    {
+      "slug": "symmetric-tree",
+      "id": "101",
+      "title": "Symmetric Tree",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/symmetric-tree/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 1,
+  "remaining": 2,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": true,
+  "solved_anything_today": false,
   "stats": {
     "total": 43,
     "easy": 39,
@@ -36,7 +36,7 @@
     "streak": 17,
     "active_days": 27
   },
-  "next_date": "2026-12-14",
+  "next_date": "2026-12-15",
   "next_questions": [
     {
       "slug": "intersection-of-two-linked-lists",
