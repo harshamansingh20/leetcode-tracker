@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-17",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-17T13:54:32.595781+00:00",
+  "checked_at": "2026-12-17T14:13:01.774877+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Intersection of Two Linked Lists",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-17T14:12:24+00:00"
     },
     {
       "slug": "balanced-binary-tree",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 45,
-    "easy": 40,
+    "total": 46,
+    "easy": 41,
     "medium": 5,
     "hard": 0,
-    "streak": 20,
-    "active_days": 30
+    "streak": 21,
+    "active_days": 31
   },
   "next_date": "2026-12-18",
   "next_questions": [
-    {
-      "slug": "intersection-of-two-linked-lists",
-      "id": "160",
-      "title": "Intersection of Two Linked Lists",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
-    },
     {
       "slug": "balanced-binary-tree",
       "id": "110",
       "title": "Balanced Binary Tree",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/balanced-binary-tree/"
+    },
+    {
+      "slug": "remove-nth-node-from-end-of-list",
+      "id": "19",
+      "title": "Remove Nth Node From End of List",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
     }
   ]
 }
