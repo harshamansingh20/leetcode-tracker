@@ -1,8 +1,8 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-16T23:49:28.788171+00:00",
+  "checked_at": "2026-12-17T00:07:43.197994+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -15,19 +15,19 @@
       "solved_at": null
     },
     {
-      "slug": "design-linked-list",
-      "id": "707",
-      "title": "Design Linked List",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/design-linked-list/",
-      "solved": true,
-      "solved_at": "2026-12-16T07:49:19+00:00"
+      "slug": "balanced-binary-tree",
+      "id": "110",
+      "title": "Balanced Binary Tree",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/balanced-binary-tree/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 1,
+  "remaining": 2,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": true,
+  "solved_anything_today": false,
   "stats": {
     "total": 45,
     "easy": 40,
@@ -36,7 +36,7 @@
     "streak": 20,
     "active_days": 30
   },
-  "next_date": "2026-12-17",
+  "next_date": "2026-12-18",
   "next_questions": [
     {
       "slug": "intersection-of-two-linked-lists",
