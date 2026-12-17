@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-17",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-17T15:44:49.578911+00:00",
+  "checked_at": "2026-12-17T16:03:07.253860+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -20,17 +20,17 @@
       "title": "Balanced Binary Tree",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/balanced-binary-tree/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-17T15:54:31+00:00"
     }
   ],
-  "remaining": 1,
-  "all_done": false,
-  "all_done_at": null,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2026-12-17T16:03:07.253860+00:00",
   "solved_anything_today": true,
   "stats": {
-    "total": 46,
-    "easy": 41,
+    "total": 47,
+    "easy": 42,
     "medium": 5,
     "hard": 0,
     "streak": 21,
@@ -39,18 +39,18 @@
   "next_date": "2026-12-18",
   "next_questions": [
     {
-      "slug": "balanced-binary-tree",
-      "id": "110",
-      "title": "Balanced Binary Tree",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/balanced-binary-tree/"
-    },
-    {
       "slug": "remove-nth-node-from-end-of-list",
       "id": "19",
       "title": "Remove Nth Node From End of List",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+    },
+    {
+      "slug": "diameter-of-binary-tree",
+      "id": "543",
+      "title": "Diameter of Binary Tree",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/diameter-of-binary-tree/"
     }
   ]
 }
