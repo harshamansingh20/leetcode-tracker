@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-17T23:54:31.904798+00:00",
+  "checked_at": "2026-12-18T00:13:08.501746+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "intersection-of-two-linked-lists",
-      "id": "160",
-      "title": "Intersection of Two Linked Lists",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-      "solved": true,
-      "solved_at": "2026-12-17T14:12:24+00:00"
+      "slug": "remove-nth-node-from-end-of-list",
+      "id": "19",
+      "title": "Remove Nth Node From End of List",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "balanced-binary-tree",
-      "id": "110",
-      "title": "Balanced Binary Tree",
+      "slug": "diameter-of-binary-tree",
+      "id": "543",
+      "title": "Diameter of Binary Tree",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/balanced-binary-tree/",
-      "solved": true,
-      "solved_at": "2026-12-17T15:54:31+00:00"
+      "link": "https://leetcode.com/problems/diameter-of-binary-tree/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-17T16:03:07.253860+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 47,
     "easy": 42,
@@ -36,7 +36,7 @@
     "streak": 21,
     "active_days": 31
   },
-  "next_date": "2026-12-18",
+  "next_date": "2026-12-19",
   "next_questions": [
     {
       "slug": "remove-nth-node-from-end-of-list",
