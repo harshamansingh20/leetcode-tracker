@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-18",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-18T14:36:17.943869+00:00",
+  "checked_at": "2026-12-18T14:54:39.620970+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -20,21 +20,21 @@
       "title": "Diameter of Binary Tree",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/diameter-of-binary-tree/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-18T14:43:38+00:00"
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 47,
-    "easy": 42,
+    "total": 48,
+    "easy": 43,
     "medium": 5,
     "hard": 0,
-    "streak": 21,
-    "active_days": 31
+    "streak": 22,
+    "active_days": 32
   },
   "next_date": "2026-12-19",
   "next_questions": [
@@ -46,11 +46,11 @@
       "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
     },
     {
-      "slug": "diameter-of-binary-tree",
-      "id": "543",
-      "title": "Diameter of Binary Tree",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/diameter-of-binary-tree/"
+      "slug": "linked-list-cycle-ii",
+      "id": "142",
+      "title": "Linked List Cycle II",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/linked-list-cycle-ii/"
     }
   ]
 }
