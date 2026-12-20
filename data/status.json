@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-19T23:49:52.654723+00:00",
+  "checked_at": "2026-12-20T00:08:25.586772+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "remove-nth-node-from-end-of-list",
-      "id": "19",
-      "title": "Remove Nth Node From End of List",
+      "slug": "binary-tree-level-order-traversal",
+      "id": "102",
+      "title": "Binary Tree Level Order Traversal",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
-      "solved": true,
-      "solved_at": "2026-12-19T16:25:28+00:00"
+      "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "linked-list-cycle-ii",
-      "id": "142",
-      "title": "Linked List Cycle II",
+      "slug": "rotate-list",
+      "id": "61",
+      "title": "Rotate List",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/linked-list-cycle-ii/",
-      "solved": true,
-      "solved_at": "2026-12-19T16:34:45+00:00"
+      "link": "https://leetcode.com/problems/rotate-list/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-19T16:45:17.296990+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 50,
     "easy": 43,
@@ -36,7 +36,7 @@
     "streak": 23,
     "active_days": 33
   },
-  "next_date": "2026-12-20",
+  "next_date": "2026-12-21",
   "next_questions": [
     {
       "slug": "binary-tree-level-order-traversal",
