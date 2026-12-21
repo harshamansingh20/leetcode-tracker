@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-20T23:46:01.032743+00:00",
+  "checked_at": "2026-12-21T00:44:27.883295+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "binary-tree-level-order-traversal",
-      "id": "102",
-      "title": "Binary Tree Level Order Traversal",
+      "slug": "check-completeness-of-a-binary-tree",
+      "id": "958",
+      "title": "Check Completeness of a Binary Tree",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
-      "solved": true,
-      "solved_at": "2026-12-20T14:36:45+00:00"
+      "link": "https://leetcode.com/problems/check-completeness-of-a-binary-tree/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "rotate-list",
-      "id": "61",
-      "title": "Rotate List",
+      "slug": "odd-even-linked-list",
+      "id": "328",
+      "title": "Odd Even Linked List",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/rotate-list/",
-      "solved": true,
-      "solved_at": "2026-12-20T14:57:02+00:00"
+      "link": "https://leetcode.com/problems/odd-even-linked-list/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-20T15:05:32.016076+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 52,
     "easy": 43,
@@ -36,7 +36,7 @@
     "streak": 24,
     "active_days": 34
   },
-  "next_date": "2026-12-21",
+  "next_date": "2026-12-22",
   "next_questions": [
     {
       "slug": "check-completeness-of-a-binary-tree",
