@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-21",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-21T07:41:41.887022+00:00",
+  "checked_at": "2026-12-21T08:00:04.192177+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Check Completeness of a Binary Tree",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/check-completeness-of-a-binary-tree/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-21T07:52:21+00:00"
     },
     {
       "slug": "odd-even-linked-list",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 52,
+    "total": 53,
     "easy": 43,
-    "medium": 9,
+    "medium": 10,
     "hard": 0,
-    "streak": 24,
-    "active_days": 34
+    "streak": 25,
+    "active_days": 35
   },
   "next_date": "2026-12-22",
   "next_questions": [
-    {
-      "slug": "check-completeness-of-a-binary-tree",
-      "id": "958",
-      "title": "Check Completeness of a Binary Tree",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/check-completeness-of-a-binary-tree/"
-    },
     {
       "slug": "odd-even-linked-list",
       "id": "328",
       "title": "Odd Even Linked List",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/odd-even-linked-list/"
+    },
+    {
+      "slug": "search-in-a-binary-search-tree",
+      "id": "700",
+      "title": "Search in a Binary Search Tree",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/search-in-a-binary-search-tree/"
     }
   ]
 }
