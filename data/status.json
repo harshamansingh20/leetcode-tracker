@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-21T23:47:05.614936+00:00",
+  "checked_at": "2026-12-22T00:05:30.813754+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "check-completeness-of-a-binary-tree",
-      "id": "958",
-      "title": "Check Completeness of a Binary Tree",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/check-completeness-of-a-binary-tree/",
-      "solved": true,
-      "solved_at": "2026-12-21T07:52:21+00:00"
+      "slug": "search-in-a-binary-search-tree",
+      "id": "700",
+      "title": "Search in a Binary Search Tree",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "odd-even-linked-list",
-      "id": "328",
-      "title": "Odd Even Linked List",
+      "slug": "design-browser-history",
+      "id": "1472",
+      "title": "Design Browser History",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/odd-even-linked-list/",
-      "solved": true,
-      "solved_at": "2026-12-21T10:59:34+00:00"
+      "link": "https://leetcode.com/problems/design-browser-history/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-21T11:04:30.798127+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 54,
     "easy": 43,
@@ -36,7 +36,7 @@
     "streak": 25,
     "active_days": 35
   },
-  "next_date": "2026-12-22",
+  "next_date": "2026-12-23",
   "next_questions": [
     {
       "slug": "search-in-a-binary-search-tree",
