@@ -115,6 +115,16 @@ _EXTRAS = [
 SYLLABUS_PROBLEMS = [s for pair in zip(_TRACK_A, _TRACK_B) for s in pair]
 SYLLABUS_PROBLEMS += _TRACK_A[len(_TRACK_B):] + _TRACK_B[len(_TRACK_A):] + _EXTRAS
 
+# Questions set aside until a date (inclusive), then they come back in order.
+SKIP_UNTIL = {
+    "design-browser-history": "2026-12-27",  # not expected in the DSA exam
+}
+
+
+def skipped(slug, day):
+    until = SKIP_UNTIL.get(slug)
+    return until is not None and day <= until
+
 
 def syllabus_mode(day):
     return day <= SYLLABUS_UNTIL
@@ -125,7 +135,10 @@ def pool_for(day):
 
 
 def allowed(slug, day):
-    """In syllabus mode, only syllabus questions may be (or stay) picked."""
+    """In syllabus mode, only syllabus questions may be (or stay) picked.
+    Questions in SKIP_UNTIL are left out until their date has passed."""
+    if skipped(slug, day):
+        return False
     return not syllabus_mode(day) or slug in SYLLABUS_PROBLEMS
 
 
@@ -193,7 +206,7 @@ def fill(chosen, solved, day):
     for slug in pool_for(day):
         if len(chosen) >= PER_DAY:
             break
-        if slug not in solved and slug not in chosen:
+        if slug not in solved and slug not in chosen and allowed(slug, day):
             chosen.append(slug)
     return chosen
 
