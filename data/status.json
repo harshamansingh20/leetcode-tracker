@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-22T23:54:17.784372+00:00",
+  "checked_at": "2026-12-23T00:12:39.066087+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "search-in-a-binary-search-tree",
-      "id": "700",
-      "title": "Search in a Binary Search Tree",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
-      "solved": true,
-      "solved_at": "2026-12-22T16:48:32+00:00"
+      "slug": "insertion-sort-list",
+      "id": "147",
+      "title": "Insertion Sort List",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/insertion-sort-list/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "insert-into-a-binary-search-tree",
-      "id": "701",
-      "title": "Insert into a Binary Search Tree",
+      "slug": "validate-binary-search-tree",
+      "id": "98",
+      "title": "Validate Binary Search Tree",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
-      "solved": true,
-      "solved_at": "2026-12-22T17:06:51+00:00"
+      "link": "https://leetcode.com/problems/validate-binary-search-tree/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-22T17:13:55.697184+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 56,
     "easy": 44,
@@ -36,7 +36,7 @@
     "streak": 26,
     "active_days": 36
   },
-  "next_date": "2026-12-23",
+  "next_date": "2026-12-24",
   "next_questions": [
     {
       "slug": "insertion-sort-list",
