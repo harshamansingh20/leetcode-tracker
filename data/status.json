@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-24",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-24T16:53:38.298523+00:00",
+  "checked_at": "2026-12-24T17:12:03.663679+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Implement Queue using Stacks",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/implement-queue-using-stacks/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-24T16:58:57+00:00"
     },
     {
       "slug": "lowest-common-ancestor-of-a-binary-search-tree",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 58,
-    "easy": 44,
+    "total": 59,
+    "easy": 45,
     "medium": 14,
     "hard": 0,
-    "streak": 27,
-    "active_days": 37
+    "streak": 28,
+    "active_days": 38
   },
   "next_date": "2026-12-25",
   "next_questions": [
-    {
-      "slug": "implement-queue-using-stacks",
-      "id": "232",
-      "title": "Implement Queue using Stacks",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/implement-queue-using-stacks/"
-    },
     {
       "slug": "lowest-common-ancestor-of-a-binary-search-tree",
       "id": "235",
       "title": "Lowest Common Ancestor of a Binary Search Tree",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+    },
+    {
+      "slug": "implement-stack-using-queues",
+      "id": "225",
+      "title": "Implement Stack using Queues",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/implement-stack-using-queues/"
     }
   ]
 }
