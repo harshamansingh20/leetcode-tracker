@@ -121,6 +121,19 @@ SKIP_UNTIL = {
 }
 
 
+# Days with a hand-picked list instead of the usual PER_DAY picks. Only that
+# date changes; the normal queue (and anything it would have picked) resumes
+# the next day.
+DAY_OVERRIDES = {
+    # Day before the DSA exam: one round of the syllabus topics not yet practised.
+    "2026-12-27": [
+        "design-hashmap", "last-stone-weight", "sort-an-array",
+        "evaluate-reverse-polish-notation", "design-circular-deque",
+        "find-if-path-exists-in-graph", "network-delay-time",
+    ],
+}
+
+
 def skipped(slug, day):
     until = SKIP_UNTIL.get(slug)
     return until is not None and day <= until
@@ -137,6 +150,8 @@ def pool_for(day):
 def allowed(slug, day):
     """In syllabus mode, only syllabus questions may be (or stay) picked.
     Questions in SKIP_UNTIL are left out until their date has passed."""
+    if slug in DAY_OVERRIDES.get(day, []):
+        return True
     if skipped(slug, day):
         return False
     return not syllabus_mode(day) or slug in SYLLABUS_PROBLEMS
@@ -212,7 +227,10 @@ def fill(chosen, solved, day):
 
 
 def pick_today(prev, solved, today):
-    """Carry over yesterday's unsolved questions, then fill with new ones."""
+    """Carry over yesterday's unsolved questions, then fill with new ones.
+    A date in DAY_OVERRIDES gets exactly its list instead."""
+    if today in DAY_OVERRIDES:
+        return list(DAY_OVERRIDES[today])
     chosen = []
     if prev and prev.get("date") != today:
         chosen = [q["slug"] for q in prev.get("questions", [])
@@ -224,7 +242,9 @@ def build_status(recent, stats, solved, prev, now, fetch_q=fetch_question):
     today = now.strftime("%Y-%m-%d")
     day_start = now.replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
 
-    if prev and prev.get("date") == today:
+    if prev and prev.get("date") == today and (
+            today not in DAY_OVERRIDES
+            or [q["slug"] for q in prev["questions"]] == DAY_OVERRIDES[today]):
         slugs = [q["slug"] for q in prev["questions"]]
         meta = {q["slug"]: q for q in prev["questions"]}
         # Pool changed mid-day: swap out unsolved questions that no longer fit.
