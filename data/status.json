@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-26",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-26T18:06:46.927688+00:00",
+  "checked_at": "2026-12-26T18:09:44.889635+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -39,18 +39,53 @@
   "next_date": "2026-12-27",
   "next_questions": [
     {
-      "slug": "min-stack",
-      "id": "155",
-      "title": "Min Stack",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/min-stack/"
+      "slug": "design-hashmap",
+      "id": "706",
+      "title": "Design HashMap",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/design-hashmap/"
     },
     {
-      "slug": "sort-list",
-      "id": "148",
-      "title": "Sort List",
+      "slug": "last-stone-weight",
+      "id": "1046",
+      "title": "Last Stone Weight",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/last-stone-weight/"
+    },
+    {
+      "slug": "sort-an-array",
+      "id": "912",
+      "title": "Sort an Array",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/sort-list/"
+      "link": "https://leetcode.com/problems/sort-an-array/"
+    },
+    {
+      "slug": "evaluate-reverse-polish-notation",
+      "id": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+    },
+    {
+      "slug": "design-circular-deque",
+      "id": "641",
+      "title": "Design Circular Deque",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/design-circular-deque/"
+    },
+    {
+      "slug": "find-if-path-exists-in-graph",
+      "id": "1971",
+      "title": "Find if Path Exists in Graph",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/"
+    },
+    {
+      "slug": "network-delay-time",
+      "id": "743",
+      "title": "Network Delay Time",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/network-delay-time/"
     }
   ]
 }
