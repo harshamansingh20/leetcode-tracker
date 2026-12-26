@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-25T23:46:31.320845+00:00",
+  "checked_at": "2026-12-26T00:05:10.457909+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "implement-stack-using-queues",
-      "id": "225",
-      "title": "Implement Stack using Queues",
+      "slug": "baseball-game",
+      "id": "682",
+      "title": "Baseball Game",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/implement-stack-using-queues/",
-      "solved": true,
-      "solved_at": "2026-12-25T14:22:43+00:00"
+      "link": "https://leetcode.com/problems/baseball-game/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "delete-node-in-a-bst",
-      "id": "450",
-      "title": "Delete Node in a BST",
+      "slug": "kth-smallest-element-in-a-bst",
+      "id": "230",
+      "title": "Kth Smallest Element in a BST",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/delete-node-in-a-bst/",
-      "solved": true,
-      "solved_at": "2026-12-25T14:30:10+00:00"
+      "link": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-25T14:45:41.199934+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 62,
     "easy": 46,
@@ -36,7 +36,7 @@
     "streak": 29,
     "active_days": 39
   },
-  "next_date": "2026-12-26",
+  "next_date": "2026-12-27",
   "next_questions": [
     {
       "slug": "baseball-game",
