@@ -117,7 +117,7 @@ SYLLABUS_PROBLEMS += _TRACK_A[len(_TRACK_B):] + _TRACK_B[len(_TRACK_A):] + _EXTR
 
 # Questions set aside until a date (inclusive), then they come back in order.
 SKIP_UNTIL = {
-    "design-browser-history": "2026-12-28",  # not expected in the DSA exam (Dec 28)
+    "design-browser-history": "2027-01-03",  # held until Jan 3 (user ask, Dec 27)
 }
 
 
@@ -134,7 +134,7 @@ DAY_OVERRIDES = {
 # Questions that jump the queue from a date on (inclusive), in this order,
 # at the normal PER_DAY. Until that date they are held back entirely.
 PRIORITY_FROM = {
-    "2026-12-29": [  # rest of the Dec 27 gap list, after the DSA exam
+    "2026-12-28": [  # rest of the Dec 27 gap list, from exam day
         "last-stone-weight", "evaluate-reverse-polish-notation",
         "design-circular-deque", "find-if-path-exists-in-graph",
         "network-delay-time",
