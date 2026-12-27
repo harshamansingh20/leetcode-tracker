@@ -117,7 +117,7 @@ SYLLABUS_PROBLEMS += _TRACK_A[len(_TRACK_B):] + _TRACK_B[len(_TRACK_A):] + _EXTR
 
 # Questions set aside until a date (inclusive), then they come back in order.
 SKIP_UNTIL = {
-    "design-browser-history": "2026-12-27",  # not expected in the DSA exam
+    "design-browser-history": "2026-12-28",  # not expected in the DSA exam (Dec 28)
 }
 
 
@@ -125,13 +125,31 @@ SKIP_UNTIL = {
 # date changes; the normal queue (and anything it would have picked) resumes
 # the next day.
 DAY_OVERRIDES = {
-    # Day before the DSA exam: one round of the syllabus topics not yet practised.
-    "2026-12-27": [
-        "design-hashmap", "last-stone-weight", "sort-an-array",
-        "evaluate-reverse-polish-notation", "design-circular-deque",
-        "find-if-path-exists-in-graph", "network-delay-time",
+    # Day before the DSA exam: cut down to the sorting question (HashMap was
+    # already solved). The rest of the gap list waits until after the exam.
+    "2026-12-27": ["design-hashmap", "sort-an-array"],
+}
+
+
+# Questions that jump the queue from a date on (inclusive), in this order,
+# at the normal PER_DAY. Until that date they are held back entirely.
+PRIORITY_FROM = {
+    "2026-12-29": [  # rest of the Dec 27 gap list, after the DSA exam
+        "last-stone-weight", "evaluate-reverse-polish-notation",
+        "design-circular-deque", "find-if-path-exists-in-graph",
+        "network-delay-time",
     ],
 }
+
+
+def held(slug, day):
+    return any(day < start and slug in slugs
+               for start, slugs in PRIORITY_FROM.items())
+
+
+def priority(day):
+    return [s for start, slugs in sorted(PRIORITY_FROM.items())
+            if day >= start for s in slugs]
 
 
 def skipped(slug, day):
@@ -144,7 +162,9 @@ def syllabus_mode(day):
 
 
 def pool_for(day):
-    return SYLLABUS_PROBLEMS if syllabus_mode(day) else PROBLEMS
+    base = SYLLABUS_PROBLEMS if syllabus_mode(day) else PROBLEMS
+    first = priority(day)
+    return first + [s for s in base if s not in first]
 
 
 def allowed(slug, day):
@@ -152,9 +172,10 @@ def allowed(slug, day):
     Questions in SKIP_UNTIL are left out until their date has passed."""
     if slug in DAY_OVERRIDES.get(day, []):
         return True
-    if skipped(slug, day):
+    if skipped(slug, day) or held(slug, day):
         return False
-    return not syllabus_mode(day) or slug in SYLLABUS_PROBLEMS
+    return (not syllabus_mode(day) or slug in SYLLABUS_PROBLEMS
+            or slug in priority(day))
 
 
 def gql(query, variables):
