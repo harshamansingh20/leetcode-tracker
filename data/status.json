@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-27",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-27T13:47:16.097145+00:00",
+  "checked_at": "2026-12-27T14:05:39.084589+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -20,37 +20,37 @@
       "title": "Sort an Array",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/sort-an-array/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-27T14:04:14+00:00"
     }
   ],
-  "remaining": 1,
-  "all_done": false,
-  "all_done_at": null,
-  "solved_anything_today": false,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2026-12-27T14:05:39.084589+00:00",
+  "solved_anything_today": true,
   "stats": {
-    "total": 65,
+    "total": 66,
     "easy": 48,
-    "medium": 17,
+    "medium": 18,
     "hard": 0,
-    "streak": 30,
-    "active_days": 40
+    "streak": 31,
+    "active_days": 41
   },
   "next_date": "2026-12-28",
   "next_questions": [
-    {
-      "slug": "sort-an-array",
-      "id": "912",
-      "title": "Sort an Array",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/sort-an-array/"
-    },
     {
       "slug": "last-stone-weight",
       "id": "1046",
       "title": "Last Stone Weight",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/last-stone-weight/"
+    },
+    {
+      "slug": "evaluate-reverse-polish-notation",
+      "id": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
     }
   ]
 }
