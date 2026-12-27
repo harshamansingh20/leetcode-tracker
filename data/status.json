@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-27",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-27T08:48:50.499987+00:00",
+  "checked_at": "2026-12-27T08:50:44.731105+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -46,11 +46,11 @@
       "link": "https://leetcode.com/problems/sort-an-array/"
     },
     {
-      "slug": "min-stack",
-      "id": "155",
-      "title": "Min Stack",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/min-stack/"
+      "slug": "last-stone-weight",
+      "id": "1046",
+      "title": "Last Stone Weight",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/last-stone-weight/"
     }
   ]
 }
