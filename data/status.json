@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-27T23:48:57.722629+00:00",
+  "checked_at": "2026-12-28T00:07:19.705456+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "design-hashmap",
-      "id": "706",
-      "title": "Design HashMap",
+      "slug": "last-stone-weight",
+      "id": "1046",
+      "title": "Last Stone Weight",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/design-hashmap/",
-      "solved": true,
-      "solved_at": "2026-12-26T18:31:43+00:00"
+      "link": "https://leetcode.com/problems/last-stone-weight/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "sort-an-array",
-      "id": "912",
-      "title": "Sort an Array",
+      "slug": "evaluate-reverse-polish-notation",
+      "id": "150",
+      "title": "Evaluate Reverse Polish Notation",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/sort-an-array/",
-      "solved": true,
-      "solved_at": "2026-12-27T14:04:14+00:00"
+      "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-27T14:05:39.084589+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 66,
     "easy": 48,
@@ -36,7 +36,7 @@
     "streak": 31,
     "active_days": 41
   },
-  "next_date": "2026-12-28",
+  "next_date": "2026-12-29",
   "next_questions": [
     {
       "slug": "last-stone-weight",
