@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-29",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-29T10:06:27.646912+00:00",
+  "checked_at": "2026-12-29T10:24:50.624672+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Evaluate Reverse Polish Notation",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-29T10:19:35+00:00"
     },
     {
       "slug": "design-circular-deque",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 67,
+    "total": 68,
     "easy": 49,
-    "medium": 18,
+    "medium": 19,
     "hard": 0,
-    "streak": 32,
-    "active_days": 42
+    "streak": 33,
+    "active_days": 43
   },
   "next_date": "2026-12-30",
   "next_questions": [
-    {
-      "slug": "evaluate-reverse-polish-notation",
-      "id": "150",
-      "title": "Evaluate Reverse Polish Notation",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
-    },
     {
       "slug": "design-circular-deque",
       "id": "641",
       "title": "Design Circular Deque",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/design-circular-deque/"
+    },
+    {
+      "slug": "find-if-path-exists-in-graph",
+      "id": "1971",
+      "title": "Find if Path Exists in Graph",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/"
     }
   ]
 }
