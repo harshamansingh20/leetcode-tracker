@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2026-12-29",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-29T10:43:12.139053+00:00",
+  "checked_at": "2026-12-29T11:01:42.031353+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -20,18 +20,18 @@
       "title": "Design Circular Deque",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/design-circular-deque/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2026-12-29T10:53:31+00:00"
     }
   ],
-  "remaining": 1,
-  "all_done": false,
-  "all_done_at": null,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2026-12-29T11:01:42.031353+00:00",
   "solved_anything_today": true,
   "stats": {
-    "total": 68,
+    "total": 69,
     "easy": 49,
-    "medium": 19,
+    "medium": 20,
     "hard": 0,
     "streak": 33,
     "active_days": 43
@@ -39,18 +39,18 @@
   "next_date": "2026-12-30",
   "next_questions": [
     {
-      "slug": "design-circular-deque",
-      "id": "641",
-      "title": "Design Circular Deque",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/design-circular-deque/"
-    },
-    {
       "slug": "find-if-path-exists-in-graph",
       "id": "1971",
       "title": "Find if Path Exists in Graph",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/"
+    },
+    {
+      "slug": "network-delay-time",
+      "id": "743",
+      "title": "Network Delay Time",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/network-delay-time/"
     }
   ]
 }
