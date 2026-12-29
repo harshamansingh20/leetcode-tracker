@@ -1,19 +1,10 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-28T23:51:27.850789+00:00",
+  "checked_at": "2026-12-29T00:09:53.012682+00:00",
   "leetcode_reachable": true,
   "questions": [
-    {
-      "slug": "last-stone-weight",
-      "id": "1046",
-      "title": "Last Stone Weight",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/last-stone-weight/",
-      "solved": true,
-      "solved_at": "2026-12-28T18:14:48+00:00"
-    },
     {
       "slug": "evaluate-reverse-polish-notation",
       "id": "150",
@@ -22,12 +13,21 @@
       "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
       "solved": false,
       "solved_at": null
+    },
+    {
+      "slug": "design-circular-deque",
+      "id": "641",
+      "title": "Design Circular Deque",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/design-circular-deque/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 1,
+  "remaining": 2,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": true,
+  "solved_anything_today": false,
   "stats": {
     "total": 67,
     "easy": 49,
@@ -36,7 +36,7 @@
     "streak": 32,
     "active_days": 42
   },
-  "next_date": "2026-12-29",
+  "next_date": "2026-12-30",
   "next_questions": [
     {
       "slug": "evaluate-reverse-polish-notation",
