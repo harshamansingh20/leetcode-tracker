@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-29T23:45:18.170412+00:00",
+  "checked_at": "2026-12-30T00:03:42.782510+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "evaluate-reverse-polish-notation",
-      "id": "150",
-      "title": "Evaluate Reverse Polish Notation",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
-      "solved": true,
-      "solved_at": "2026-12-29T10:19:35+00:00"
+      "slug": "find-if-path-exists-in-graph",
+      "id": "1971",
+      "title": "Find if Path Exists in Graph",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "design-circular-deque",
-      "id": "641",
-      "title": "Design Circular Deque",
+      "slug": "network-delay-time",
+      "id": "743",
+      "title": "Network Delay Time",
       "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/design-circular-deque/",
-      "solved": true,
-      "solved_at": "2026-12-29T10:53:31+00:00"
+      "link": "https://leetcode.com/problems/network-delay-time/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-29T11:01:42.031353+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 69,
     "easy": 49,
@@ -36,7 +36,7 @@
     "streak": 33,
     "active_days": 43
   },
-  "next_date": "2026-12-30",
+  "next_date": "2026-12-31",
   "next_questions": [
     {
       "slug": "find-if-path-exists-in-graph",
