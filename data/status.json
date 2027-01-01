@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2026-12-31T23:44:04.606440+00:00",
+  "checked_at": "2027-01-01T00:02:36.362685+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "min-stack",
-      "id": "155",
-      "title": "Min Stack",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/min-stack/",
-      "solved": true,
-      "solved_at": "2026-12-31T13:32:54+00:00"
+      "slug": "number-of-recent-calls",
+      "id": "933",
+      "title": "Number of Recent Calls",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/number-of-recent-calls/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "sort-list",
-      "id": "148",
-      "title": "Sort List",
-      "difficulty": "Medium",
-      "link": "https://leetcode.com/problems/sort-list/",
-      "solved": true,
-      "solved_at": "2026-12-31T14:36:58+00:00"
+      "slug": "flood-fill",
+      "id": "733",
+      "title": "Flood Fill",
+      "difficulty": "Easy",
+      "link": "https://leetcode.com/problems/flood-fill/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2026-12-31T14:40:45.945844+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 73,
     "easy": 50,
@@ -36,7 +36,7 @@
     "streak": 35,
     "active_days": 45
   },
-  "next_date": "2027-01-01",
+  "next_date": "2027-01-02",
   "next_questions": [
     {
       "slug": "number-of-recent-calls",
