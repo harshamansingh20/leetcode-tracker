@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2027-01-01",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2027-01-01T08:16:59.630967+00:00",
+  "checked_at": "2027-01-01T08:35:32.690217+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -20,17 +20,17 @@
       "title": "Flood Fill",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/flood-fill/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2027-01-01T08:25:52+00:00"
     }
   ],
-  "remaining": 1,
-  "all_done": false,
-  "all_done_at": null,
+  "remaining": 0,
+  "all_done": true,
+  "all_done_at": "2027-01-01T08:35:32.690217+00:00",
   "solved_anything_today": true,
   "stats": {
-    "total": 74,
-    "easy": 51,
+    "total": 75,
+    "easy": 52,
     "medium": 23,
     "hard": 0,
     "streak": 36,
@@ -39,18 +39,18 @@
   "next_date": "2027-01-02",
   "next_questions": [
     {
-      "slug": "flood-fill",
-      "id": "733",
-      "title": "Flood Fill",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/flood-fill/"
-    },
-    {
       "slug": "next-greater-element-i",
       "id": "496",
       "title": "Next Greater Element I",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/next-greater-element-i/"
+    },
+    {
+      "slug": "number-of-islands",
+      "id": "200",
+      "title": "Number of Islands",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/number-of-islands/"
     }
   ]
 }
