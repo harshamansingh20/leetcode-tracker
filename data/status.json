@@ -2,7 +2,7 @@
   "username": "PCfvKlT0Rc",
   "date": "2027-01-02",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2027-01-02T12:12:04.360204+00:00",
+  "checked_at": "2027-01-02T12:30:41.458114+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
@@ -11,8 +11,8 @@
       "title": "Next Greater Element I",
       "difficulty": "Easy",
       "link": "https://leetcode.com/problems/next-greater-element-i/",
-      "solved": false,
-      "solved_at": null
+      "solved": true,
+      "solved_at": "2027-01-02T12:15:48+00:00"
     },
     {
       "slug": "number-of-islands",
@@ -24,33 +24,33 @@
       "solved_at": null
     }
   ],
-  "remaining": 2,
+  "remaining": 1,
   "all_done": false,
   "all_done_at": null,
-  "solved_anything_today": false,
+  "solved_anything_today": true,
   "stats": {
-    "total": 75,
-    "easy": 52,
+    "total": 76,
+    "easy": 53,
     "medium": 23,
     "hard": 0,
-    "streak": 36,
-    "active_days": 46
+    "streak": 37,
+    "active_days": 47
   },
   "next_date": "2027-01-03",
   "next_questions": [
-    {
-      "slug": "next-greater-element-i",
-      "id": "496",
-      "title": "Next Greater Element I",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/next-greater-element-i/"
-    },
     {
       "slug": "number-of-islands",
       "id": "200",
       "title": "Number of Islands",
       "difficulty": "Medium",
       "link": "https://leetcode.com/problems/number-of-islands/"
+    },
+    {
+      "slug": "design-circular-queue",
+      "id": "622",
+      "title": "Design Circular Queue",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/design-circular-queue/"
     }
   ]
 }
