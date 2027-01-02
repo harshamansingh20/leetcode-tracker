@@ -1,33 +1,33 @@
 {
   "username": "PCfvKlT0Rc",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "day_note": "Day = LeetCode streak day (UTC), starts 5:30 AM IST",
-  "checked_at": "2027-01-01T23:50:31.156597+00:00",
+  "checked_at": "2027-01-02T00:08:43.187445+00:00",
   "leetcode_reachable": true,
   "questions": [
     {
-      "slug": "number-of-recent-calls",
-      "id": "933",
-      "title": "Number of Recent Calls",
+      "slug": "next-greater-element-i",
+      "id": "496",
+      "title": "Next Greater Element I",
       "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/number-of-recent-calls/",
-      "solved": true,
-      "solved_at": "2027-01-01T06:57:51+00:00"
+      "link": "https://leetcode.com/problems/next-greater-element-i/",
+      "solved": false,
+      "solved_at": null
     },
     {
-      "slug": "flood-fill",
-      "id": "733",
-      "title": "Flood Fill",
-      "difficulty": "Easy",
-      "link": "https://leetcode.com/problems/flood-fill/",
-      "solved": true,
-      "solved_at": "2027-01-01T08:25:52+00:00"
+      "slug": "number-of-islands",
+      "id": "200",
+      "title": "Number of Islands",
+      "difficulty": "Medium",
+      "link": "https://leetcode.com/problems/number-of-islands/",
+      "solved": false,
+      "solved_at": null
     }
   ],
-  "remaining": 0,
-  "all_done": true,
-  "all_done_at": "2027-01-01T08:35:32.690217+00:00",
-  "solved_anything_today": true,
+  "remaining": 2,
+  "all_done": false,
+  "all_done_at": null,
+  "solved_anything_today": false,
   "stats": {
     "total": 75,
     "easy": 52,
@@ -36,7 +36,7 @@
     "streak": 36,
     "active_days": 46
   },
-  "next_date": "2027-01-02",
+  "next_date": "2027-01-03",
   "next_questions": [
     {
       "slug": "next-greater-element-i",
